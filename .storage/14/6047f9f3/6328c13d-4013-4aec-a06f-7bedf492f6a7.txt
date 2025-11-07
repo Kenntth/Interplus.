@@ -1,0 +1,157 @@
+$ cd /workspace/shadcn-ui
+$ pnpm install
+
+Lockfile is up to date, resolution step is skipped
+Already up to date
+
+╭ Warning ─────────────────────────────────────────────────────────────────────╮
+│                                                                              │
+│   Ignored build scripts: core-js, esbuild, rollup, sharp.                    │
+│   Run "pnpm approve-builds" to pick which dependencies should be allowed     │
+│   to run scripts.                                                            │
+│                                                                              │
+╰──────────────────────────────────────────────────────────────────────────────╯
+
+Done in 1.2s using pnpm v10.17.0
+$ pnpm run lint
+
+
+> sistema-interplus@1.0.0 lint /workspace/shadcn-ui
+> eslint .
+
+
+/workspace/shadcn-ui/src/components/AdminDashboard.tsx
+  59:6  warning  React Hook useEffect has a missing dependency: 'handleRealtimeChange'. Either include it or remove the dependency array  react-hooks/exhaustive-deps
+
+/workspace/shadcn-ui/src/components/CoordinatorAnalyticsDashboard.tsx
+  64:39  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+  81:46  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+  81:54  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+
+/workspace/shadcn-ui/src/components/CoordinatorDashboard.tsx
+  136:6  warning  React Hook useEffect has missing dependencies: 'loadData' and 'loadTRFs'. Either include them or remove the dependency array  react-hooks/exhaustive-deps
+
+/workspace/shadcn-ui/src/components/OperatorDashboard.tsx
+   64:6   warning  React Hook useEffect has missing dependencies: 'handleRealtimeTaskChange' and 'loadData'. Either include them or remove the dependency array  react-hooks/exhaustive-deps
+   66:46  error    Unexpected any. Specify a different type                                                                                                      @typescript-eslint/no-explicit-any
+  111:37  error    Unexpected any. Specify a different type                                                                                                      @typescript-eslint/no-explicit-any
+  236:95  error    Unexpected any. Specify a different type                                                                                                      @typescript-eslint/no-explicit-any
+  238:25  error    Unexpected any. Specify a different type                                                                                                      @typescript-eslint/no-explicit-any
+  323:9   error    'additionalData' is never reassigned. Use 'const' instead                                                                                     prefer-const
+  323:25  error    Unexpected any. Specify a different type                                                                                                      @typescript-eslint/no-explicit-any
+
+/workspace/shadcn-ui/src/components/VistaDashboard.tsx
+  122:6  warning  React Hook useEffect has missing dependencies: 'handleRealtimeChange' and 'loadData'. Either include them or remove the dependency array  react-hooks/exhaustive-deps
+
+/workspace/shadcn-ui/src/components/ui/badge.tsx
+  29:17  warning  Fast refresh only works when a file only exports components. Use a new file to share constants or functions between components  react-refresh/only-export-components
+
+/workspace/shadcn-ui/src/components/ui/button.tsx
+  43:18  warning  Fast refresh only works when a file only exports components. Use a new file to share constants or functions between components  react-refresh/only-export-components
+
+/workspace/shadcn-ui/src/components/ui/form.tsx
+  122:10  warning  Fast refresh only works when a file only exports components. Use a new file to share constants or functions between components  react-refresh/only-export-components
+
+/workspace/shadcn-ui/src/components/ui/navigation-menu.tsx
+  107:3  warning  Fast refresh only works when a file only exports components. Use a new file to share constants or functions between components  react-refresh/only-export-components
+
+/workspace/shadcn-ui/src/components/ui/sidebar.tsx
+  597:3  warning  Fast refresh only works when a file only exports components. Use a new file to share constants or functions between components  react-refresh/only-export-components
+
+/workspace/shadcn-ui/src/components/ui/sonner.tsx
+  27:19  warning  Fast refresh only works when a file only exports components. Use a new file to share constants or functions between components  react-refresh/only-export-components
+
+/workspace/shadcn-ui/src/components/ui/toggle.tsx
+  37:18  warning  Fast refresh only works when a file only exports components. Use a new file to share constants or functions between components  react-refresh/only-export-components
+
+/workspace/shadcn-ui/src/contexts/AuthContext.tsx
+  103:14  warning  Fast refresh only works when a file only exports components. Use a new file to share constants or functions between components  react-refresh/only-export-components
+
+/workspace/shadcn-ui/src/contexts/NotificationContext.tsx
+  78:14  warning  Fast refresh only works when a file only exports components. Use a new file to share constants or functions between components  react-refresh/only-export-components
+
+/workspace/shadcn-ui/src/lib/browserCompat.ts
+  66:50  error  Unexpected any. Specify a different type        @typescript-eslint/no-explicit-any
+  75:25  error  Use the rest parameters instead of 'arguments'  prefer-rest-params
+  88:58  error  Unexpected any. Specify a different type        @typescript-eslint/no-explicit-any
+  95:40  error  Unexpected any. Specify a different type        @typescript-eslint/no-explicit-any
+  95:57  error  Unexpected any. Specify a different type        @typescript-eslint/no-explicit-any
+
+✖ 27 problems (14 errors, 13 warnings)
+  1 error and 0 warnings potentially fixable with the `--fix` option.
+
+ ELIFECYCLE  Command failed with exit code 1.
+$ pnpm run build
+
+
+> sistema-interplus@1.0.0 build /workspace/shadcn-ui
+> tsc && vite build
+
+vite v5.4.21 building for production...
+transforming...
+node_modules/.pnpm/next-themes@0.2.1_next@16.0.1_@babel+core@7.28.5_react-dom@18.3.1_react@18.3.1__react@1_6714412ec6896b87b3387a5983a3b56e/node_modules/next-themes/dist/index.module.js (1:1576): A comment
+
+"/*#__PURE__*/"
+
+in "node_modules/.pnpm/next-themes@0.2.1_next@16.0.1_@babel+core@7.28.5_react-dom@18.3.1_react@18.3.1__react@1_6714412ec6896b87b3387a5983a3b56e/node_modules/next-themes/dist/index.module.js" contains an annotation that Rollup cannot interpret due to the position of the comment. The comment will be removed to avoid issues.
+node_modules/.pnpm/next-themes@0.2.1_next@16.0.1_@babel+core@7.28.5_react-dom@18.3.1_react@18.3.1__react@1_6714412ec6896b87b3387a5983a3b56e/node_modules/next-themes/dist/index.module.js (1:2992): A comment
+
+"/*#__PURE__*/"
+
+in "node_modules/.pnpm/next-themes@0.2.1_next@16.0.1_@babel+core@7.28.5_react-dom@18.3.1_react@18.3.1__react@1_6714412ec6896b87b3387a5983a3b56e/node_modules/next-themes/dist/index.module.js" contains an annotation that Rollup cannot interpret due to the position of the comment. The comment will be removed to avoid issues.
+✓ 2392 modules transformed.
+x Build failed in 5.61s
+error during build:
+src/pages/Index.tsx (5:9): "CoordinatorDashboard" is not exported by "src/components/CoordinatorDashboard.tsx", imported by "src/pages/Index.tsx".
+file: /workspace/shadcn-ui/src/pages/Index.tsx:5:9
+
+3: import { LoginForm } from '@/components/LoginForm';
+4: import { AdminDashboard } from '@/components/AdminDashboard';
+5: import { CoordinatorDashboard } from '@/components/CoordinatorDashboard';
+            ^
+6: import { OperatorDashboard } from '@/components/OperatorDashboard';
+7: import VistaDashboard from '@/components/VistaDashboard';
+
+    at getRollupError (file:///workspace/shadcn-ui/node_modules/.pnpm/rollup@4.53.0/node_modules/rollup/dist/es/shared/parseAst.js:401:41)
+    at error (file:///workspace/shadcn-ui/node_modules/.pnpm/rollup@4.53.0/node_modules/rollup/dist/es/shared/parseAst.js:397:42)
+    at Module.error (file:///workspace/shadcn-ui/node_modules/.pnpm/rollup@4.53.0/node_modules/rollup/dist/es/shared/node-entry.js:16946:16)
+    at Module.traceVariable (file:///workspace/shadcn-ui/node_modules/.pnpm/rollup@4.53.0/node_modules/rollup/dist/es/shared/node-entry.js:17400:29)
+    at ModuleScope.findVariable (file:///workspace/shadcn-ui/node_modules/.pnpm/rollup@4.53.0/node_modules/rollup/dist/es/shared/node-entry.js:15067:39)
+    at FunctionScope.findVariable (file:///workspace/shadcn-ui/node_modules/.pnpm/rollup@4.53.0/node_modules/rollup/dist/es/shared/node-entry.js:5641:38)
+    at FunctionBodyScope.findVariable (file:///workspace/shadcn-ui/node_modules/.pnpm/rollup@4.53.0/node_modules/rollup/dist/es/shared/node-entry.js:5641:38)
+    at BlockScope.findVariable (file:///workspace/shadcn-ui/node_modules/.pnpm/rollup@4.53.0/node_modules/rollup/dist/es/shared/node-entry.js:5641:38)
+    at Identifier.bind (file:///workspace/shadcn-ui/node_modules/.pnpm/rollup@4.53.0/node_modules/rollup/dist/es/shared/node-entry.js:5415:40)
+    at CallExpression.bind (file:///workspace/shadcn-ui/node_modules/.pnpm/rollup@4.53.0/node_modules/rollup/dist/es/shared/node-entry.js:2802:28)
+ ELIFECYCLE  Command failed with exit code 1.
+$ pnpm run build
+
+
+> sistema-interplus@1.0.0 build /workspace/shadcn-ui
+> tsc && vite build
+
+vite v5.4.21 building for production...
+transforming...
+node_modules/.pnpm/next-themes@0.2.1_next@16.0.1_@babel+core@7.28.5_react-dom@18.3.1_react@18.3.1__react@1_6714412ec6896b87b3387a5983a3b56e/node_modules/next-themes/dist/index.module.js (1:1576): A comment
+
+"/*#__PURE__*/"
+
+in "node_modules/.pnpm/next-themes@0.2.1_next@16.0.1_@babel+core@7.28.5_react-dom@18.3.1_react@18.3.1__react@1_6714412ec6896b87b3387a5983a3b56e/node_modules/next-themes/dist/index.module.js" contains an annotation that Rollup cannot interpret due to the position of the comment. The comment will be removed to avoid issues.
+node_modules/.pnpm/next-themes@0.2.1_next@16.0.1_@babel+core@7.28.5_react-dom@18.3.1_react@18.3.1__react@1_6714412ec6896b87b3387a5983a3b56e/node_modules/next-themes/dist/index.module.js (1:2992): A comment
+
+"/*#__PURE__*/"
+
+in "node_modules/.pnpm/next-themes@0.2.1_next@16.0.1_@babel+core@7.28.5_react-dom@18.3.1_react@18.3.1__react@1_6714412ec6896b87b3387a5983a3b56e/node_modules/next-themes/dist/index.module.js" contains an annotation that Rollup cannot interpret due to the position of the comment. The comment will be removed to avoid issues.
+✓ 2393 modules transformed.
+rendering chunks...
+computing gzip size...
+dist/index.html                     1.02 kB │ gzip:   0.47 kB
+dist/assets/index-D2u1bGWi.css     74.60 kB │ gzip:  12.54 kB
+dist/assets/ui-CwxT_dKo.js         95.76 kB │ gzip:  33.28 kB
+dist/assets/vendor-D9MMKlpK.js    141.86 kB │ gzip:  45.59 kB
+dist/assets/index-8RNFC3LJ.js   1,239.11 kB │ gzip: 358.88 kB
+
+(!) Some chunks are larger than 500 kB after minification. Consider:
+- Using dynamic import() to code-split the application
+- Use build.rollupOptions.output.manualChunks to improve chunking: https://rollupjs.org/configuration-options/#output-manualchunks
+- Adjust chunk size limit for this warning via build.chunkSizeWarningLimit.
+✓ built in 10.13s

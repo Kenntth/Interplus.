@@ -1,0 +1,13 @@
+apiVersion: route.openshift.io/v1
+kind: Route
+metadata:
+  name: interplus
+spec:
+  to:
+    kind: Service
+    name: interplus
+  port:
+    targetPort: http
+  tls:
+    termination: edge
+  wildcardPolicy: None

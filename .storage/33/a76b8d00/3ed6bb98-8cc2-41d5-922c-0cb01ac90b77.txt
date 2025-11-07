@@ -1,0 +1,31 @@
+$ pnpm run build
+
+> sistema-interplus@1.0.0 build /workspace/shadcn-ui
+> tsc && vite build
+
+vite v5.4.21 building for production...
+transforming...
+node_modules/.pnpm/next-themes@0.2.1_next@16.0.1_@babel+core@7.28.5_react-dom@18.3.1_react@18.3.1__react@1_6714412ec6896b87b3387a5983a3b56e/node_modules/next-themes/dist/index.module.js (1:1576): A comment
+
+"/*#__PURE__*/"
+
+in "node_modules/.pnpm/next-themes@0.2.1_next@16.0.1_@babel+core@7.28.5_react-dom@18.3.1_react@18.3.1__react@1_6714412ec6896b87b3387a5983a3b56e/node_modules/next-themes/dist/index.module.js" contains an annotation that Rollup cannot interpret due to the position of the comment. The comment will be removed to avoid issues.
+node_modules/.pnpm/next-themes@0.2.1_next@16.0.1_@babel+core@7.28.5_react-dom@18.3.1_react@18.3.1__react@1_6714412ec6896b87b3387a5983a3b56e/node_modules/next-themes/dist/index.module.js (1:2992): A comment
+
+"/*#__PURE__*/"
+
+in "node_modules/.pnpm/next-themes@0.2.1_next@16.0.1_@babel+core@7.28.5_react-dom@18.3.1_react@18.3.1__react@1_6714412ec6896b87b3387a5983a3b56e/node_modules/next-themes/dist/index.module.js" contains an annotation that Rollup cannot interpret due to the position of the comment. The comment will be removed to avoid issues.
+✓ 2393 modules transformed.
+rendering chunks...
+computing gzip size...
+dist/index.html                     1.02 kB │ gzip:   0.47 kB
+dist/assets/index-D2u1bGWi.css     74.60 kB │ gzip:  12.54 kB
+dist/assets/ui-CwxT_dKo.js         95.76 kB │ gzip:  33.28 kB
+dist/assets/vendor-D9MMKlpK.js    141.86 kB │ gzip:  45.59 kB
+dist/assets/index-o36uHPDE.js   1,238.96 kB │ gzip: 358.83 kB
+
+(!) Some chunks are larger than 500 kB after minification. Consider:
+- Using dynamic import() to code-split the application
+- Use build.rollupOptions.output.manualChunks to improve chunking: https://rollupjs.org/configuration-options/#output-manualchunks
+- Adjust chunk size limit for this warning via build.chunkSizeWarningLimit.
+✓ built in 10.53s

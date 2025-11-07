@@ -1,0 +1,42 @@
+$ ls -la
+total 54943
+drwxrwxr-x 125 root root  1003520 Nov  7 12:18 .
+drwxr-xr-x 626 root root 54321152 Nov  7 12:18 ..
+-rw-r--r--   1 root root       32 Nov  7 10:56 .dockerignore
+-rw-r--r--   1 root root      290 Nov  7 10:53 .env.local
+-rw-r--r--   1 root root      290 Nov  7 10:58 .env.production
+-rw-rw-r--   1 root root      253 Oct 10 07:57 .gitignore
+drwxrwxr-x   3 root root     8192 Oct 10 07:57 .mgx
+-rw-r--r--   1 root root      796 Nov  7 10:56 Dockerfile
+-rwxrwxr-x   1 root root     1322 Oct 10 07:57 README.md
+-rw-rw-r--   1 root root      414 Oct 10 07:57 components.json
+drwxrwxr-x   5 root root    20480 Oct 10 07:57 database
+-rw-rw-r--   1 root root      789 Oct 10 07:57 eslint.config.js
+-rw-rw-r--   1 root root      782 Oct 10 07:57 index.html
+-rw-r--r--   1 root root      144 Nov  7 10:56 nginx.conf
+drwxr-xr-x   3 root root       19 Nov  7 12:55 node_modules
+drwxr-xr-x   9 root root    32768 Nov  7 10:58 openshift
+-rw-rw-r--   1 root root     3022 Oct 10 07:57 package.json
+-rw-r--r--   1 root root   223937 Nov  7 09:39 pnpm-lock.yaml
+-rw-rw-r--   1 root root       80 Oct 10 07:57 postcss.config.js
+drwxrwxr-x   4 root root    12288 Oct 10 07:57 public
+drwxrwxr-x  86 root root   618496 Oct 10 07:57 src
+-rw-rw-r--   1 root root     2887 Oct 10 07:57 tailwind.config.ts
+-rw-rw-r--   1 root root      818 Oct 10 07:57 template_config.json
+-rw-rw-r--   1 root root     1253 Oct 10 07:57 todo.md
+-rw-rw-r--   1 root root      652 Oct 10 07:57 tsconfig.app.json
+-rw-rw-r--   1 root root      381 Oct 10 07:57 tsconfig.json
+-rw-rw-r--   1 root root      481 Oct 10 07:57 tsconfig.node.json
+-rw-rw-r--   1 root root      693 Oct 10 07:57 vite.config.ts
+$ ls -la openshift
+
+total 1019
+drwxr-xr-x   9 root root   32768 Nov  7 10:58 .
+drwxrwxr-x 125 root root 1003520 Nov  7 12:18 ..
+-rw-r--r--   1 root root    2246 Nov  7 10:58 README_DEPLOY.md
+-rw-r--r--   1 root root     583 Nov  7 10:57 buildconfig.yaml
+-rw-r--r--   1 root root     788 Nov  7 10:57 deployment.yaml
+-rw-r--r--   1 root root      79 Nov  7 10:57 imagestream.yaml
+-rw-r--r--   1 root root     204 Nov  7 10:58 route.yaml
+-rw-r--r--   1 root root     380 Nov  7 10:57 secret.yaml
+-rw-r--r--   1 root root     159 Nov  7 10:58 service.yaml

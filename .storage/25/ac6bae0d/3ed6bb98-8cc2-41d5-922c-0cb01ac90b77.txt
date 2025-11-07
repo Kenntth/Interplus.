@@ -1,0 +1,13 @@
+$ cd /workspace/shadcn-ui
+$ find /workspace/shadcn-ui/src/components -name "*.tsx" | head -10
+
+/workspace/shadcn-ui/src/components/AdminDashboard.tsx
+/workspace/shadcn-ui/src/components/CoordinatorAnalyticsDashboard.tsx
+/workspace/shadcn-ui/src/components/CoordinatorDashboard.tsx
+/workspace/shadcn-ui/src/components/ExcelUploader.tsx
+/workspace/shadcn-ui/src/components/LoginForm.tsx
+/workspace/shadcn-ui/src/components/OperatorDashboard.tsx
+/workspace/shadcn-ui/src/components/TaskCard.tsx
+/workspace/shadcn-ui/src/components/VistaDashboard.tsx
+/workspace/shadcn-ui/src/components/ui/accordion.tsx
+/workspace/shadcn-ui/src/components/ui/alert-dialog.tsx
